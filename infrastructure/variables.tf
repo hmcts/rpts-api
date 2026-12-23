@@ -62,5 +62,5 @@ variable "alert_location" {
 variable "pg_sku" {
   description = "The SKU of the PostgreSQL Flexible Server"
   type        = string
-  default     = "GP_Standard_D2s_v3"
+  default     = "GP_Standard_D2ds_v5"
 }
